@@ -2,7 +2,7 @@
 # build-apk.sh — build the lab APK with SDK command-line tools only
 # (aapt2 + javac + d8 + zipalign + apksigner). No Gradle required.
 # Output: lab-app/build/gravion-lab.apk (debug-signed).
-set -eu
+set -euo pipefail
 
 API_LEVEL="${API_LEVEL:-34}"
 SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-$HOME/Android/Sdk}}"

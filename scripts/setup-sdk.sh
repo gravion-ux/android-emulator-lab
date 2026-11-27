@@ -2,7 +2,7 @@
 # setup-sdk.sh — install the pinned Android SDK packages for the lab.
 # Idempotent: sdkmanager skips packages that are already installed.
 # Use --dry-run to print the commands without executing them.
-set -eu
+set -euo pipefail
 
 API_LEVEL="${API_LEVEL:-34}"
 SYSTEM_IMAGE="system-images;android-${API_LEVEL};google_apis;x86_64"

@@ -5,7 +5,7 @@
 #   --save-snapshot   keep snapshot saving enabled (default: quick boot off
 #                     for a clean, repeatable state)
 #   --dry-run         print the command without executing it
-set -eu
+set -euo pipefail
 
 AVD_NAME="${AVD_NAME:-gravion_lab}"
 SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-$HOME/Android/Sdk}}"

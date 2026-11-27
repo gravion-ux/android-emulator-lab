@@ -28,6 +28,13 @@ class TestShellScripts(unittest.TestCase):
         }
         self.assertTrue(expected.issubset(names), f"missing: {expected - names}")
 
+    def test_scripts_use_pipefail_except_best_effort_ci(self):
+        for script in SCRIPTS:
+            if script.name in {"ci-deep-test.sh", "check-env.sh"}:
+                continue
+            with self.subTest(script=script.name):
+                self.assertIn("set -euo pipefail", script.read_text(encoding="utf-8"))
+
     def test_bash_syntax(self):
         for script in SCRIPTS:
             with self.subTest(script=script.name):

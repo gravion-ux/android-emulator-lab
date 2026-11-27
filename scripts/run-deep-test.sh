@@ -8,7 +8,7 @@
 # wait for boot -> frida-server -> mitmproxy CA + capture -> APK install ->
 # Frida scripts (SSL pinning / root check / crypto hooks) -> artifacts
 # (logcat, screenshot, flows, frida log) in ./artifacts/.
-set -eu
+set -euo pipefail
 
 APK="${1:-}"
 PKG="${2:-com.gravion.lab}"

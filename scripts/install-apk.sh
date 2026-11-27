@@ -3,7 +3,7 @@
 # Usage: scripts/install-apk.sh path/to/app.apk
 #        scripts/install-apk.sh path/to/splits-dir/
 # Use --dry-run as the second argument to preview the adb command.
-set -eu
+set -euo pipefail
 
 TARGET="${1:-}"
 DRY_RUN=0

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # create-avd.sh — create (or verify) the lab AVD. Idempotent: if the AVD
 # already exists it is left untouched. Use --dry-run to preview commands.
-set -eu
+set -euo pipefail
 
 API_LEVEL="${API_LEVEL:-34}"
 AVD_NAME="${AVD_NAME:-gravion_lab}"

@@ -2,7 +2,7 @@
 # setup-frida.sh — host Frida tools + frida-server on the emulator.
 # Idempotent: re-running upgrades the venv and re-pushes the server.
 # Use --dry-run to preview commands without executing them.
-set -eu
+set -euo pipefail
 
 DRY_RUN=0
 [ "${1:-}" = "--dry-run" ] && DRY_RUN=1

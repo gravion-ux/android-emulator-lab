@@ -4,7 +4,7 @@
 # Requires: emulator booted with -writable-system (scripts/launch-emulator.sh)
 # and mitmproxy installed on the host (pip install mitmproxy).
 # Use --dry-run to preview commands without executing them.
-set -eu
+set -euo pipefail
 
 DRY_RUN=0
 [ "${1:-}" = "--dry-run" ] && DRY_RUN=1
